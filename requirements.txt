@@ -12,6 +12,6 @@ drf-yasg[validation]==1.21.8
 gunicorn[gevent]==23.0.0
 hexbytes==0.3.1
 packaging>=24.2
-requests==2.32.3
+requests==2.34.2
 safe-eth-py[django]==6.3.0
 web3==6.20.3
